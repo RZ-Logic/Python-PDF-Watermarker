@@ -1,0 +1,2 @@
+# PDF Watermarking Engine
+pypdf>=4.0.0
