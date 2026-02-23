@@ -39,18 +39,18 @@ python pdf_watermarker.py
 
 4. Step 2: The script will ask for your target files. You can:
 
-    Drag and drop a single PDF.
+   *   Drag and drop a single PDF.
 
-    Highlight multiple PDFs, drag, and drop them all at once.
+   *   Highlight multiple PDFs, drag, and drop them all at once.
 
-    Drag and drop a folder containing PDFs.
+   *   Drag and drop a folder containing PDFs.
 
 5. Press Enter to process.
 
 6. Type q, quit, or exit when you are done.
 
 ## Example Workflow
-
+```
 ==================================================
            ULTIMATE PDF WATERMARKER               
 ==================================================
@@ -69,6 +69,7 @@ Scanning directory: /Users/Name/Documents/Invoices
 ------------------------------
 Drop PDFs or Folders (or 'q'): quit
 Goodbye!
+```
 
 ## License
 
